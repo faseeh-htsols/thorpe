@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+:root {
+  --font-poppins: "Poppins", sans-serif;
+  --font-ubuntu: "Ubuntu", sans-serif;
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+@theme {
+  --color-primary: #0F5157;
+  --color-secondary: #40BE8B;
+  --color-tertiary: #F3F3F3;
+  --font-primary: "Ubuntu", sans-serif;
+  --font-secondary: "Poppins", sans-serif;
+  --animate-opacity-anim: opacityAnim .3s linear forwards;
+}
+
+@keyframes opacityAnim {
+  0% {
+    opacity: 0;
+    transform: translateY(20px)
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0)
+  }
+
+}
+
+@keyframes opacityAnim {
+  0% {
+    transform:
+      translate3d(-3rem, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg);
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+    transform:
+      translate3d(0rem, 0px, 0px) scale3d(1, 1, 1) rotateX(0deg) rotateY(0deg) rotateZ(0deg) skew(0deg, 0deg)
+  }
+
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+.slideLeft {
+          animation: slideLeft 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+.slideRight {
+          animation: slideRight 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+        }
+        @keyframes slideLeft {
+          0% {
+            opacity: 0;
+            transform: translateX(40px) scale(0.97);
+          }
+          20%{
+            opacity:0.2
+          }
+          50%{
+            opacity:0.5
+          }
+          75%{
+            opacity: 0.7;
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0) scale(1);
+          }
+        }
+        @keyframes slideRight {
+          0% {
+            opacity: 0;
+            transform: translateX(-40px) scale(0.97);
+          }
+          20%{
+            opacity:0.2
+          }
+          50%{
+            opacity:0.5
+          }
+          75%{
+            opacity: 0.7;
+          }
+          100% {
+            opacity: 1;
+            transform: translateX(0) scale(1);
+          }
+        }
+@media all and (min-width:768px) {
+  .testimonial-swiper .swiper-slide.swiper-slide-next .inner-test {
+    position: relative;
+    background-color: #0F5157;
+    color: white;
+  }
+
+  .testimonial-swiper .swiper-slide.swiper-slide-next .inner-test .arrows svg {
+    fill: white;
+    transition: all .3s ease-in;
+  }
+}
+
+@media all and (max-width:767px) {
+  .testimonial-swiper .swiper-slide.swiper-slide-active .inner-test {
+    position: relative;
+    background-color: #0F5157;
+    color: white;
+  }
+
+  .testimonial-swiper .swiper-slide.swiper-slide-active .inner-test .arrows svg {
+    fill: white;
+    transition: all .3s ease-in;
+  }
+}
+
+/* .testimonial-swiper .swiper-slide.swiper-slide-next .inner-test {
+    position: relative;
+    background-color: #0F5157;
+    color: white;
+  } */
+.testimonial-swiper .swiper-slide.swiper-slide-next .inner-test {
+  position: relative;
+}
+
+.testimonial-swiper .swiper-slide.swiper-slide-next .inner-test .arrows {
+  width: 50px;
+  height: 30px;
+}
+
+
+
+.testimonial-swiper .swiper-slide .inner-test {
+  position: relative;
+  background-color: white;
+  z-index: 1;
+  border: 1px solid #40BE8B;
+  border-radius: 10px;
+  transition: all .3s ease-in;
+}
+
+.testimonial-swiper .swiper-slide .inner-test .arrows svg {
+  fill: #0F5157;
+  transition: all .3s ease-in;
+}
